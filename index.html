@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bride To Do List</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="pract3.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  </head>
+  <body>
+
+    <div class="container">
+      <div class="header">
+        <h1>Bride to do list 💍</h1>
+      </div>
+
+      <!-- Add Category Section -->
+      <div class="add-category-section">
+        <div class="add-category-bar">
+          <input type="text" id="categoryInput" placeholder="اسم الـ Category..." />
+          <div class="color-options">
+            <div class="color-dot selected" data-color="#f87fa0" style="background:#f87fa0"></div>
+            <div class="color-dot" data-color="#f4a261" style="background:#f4a261"></div>
+            <div class="color-dot" data-color="#a8d8a8" style="background:#a8d8a8"></div>
+            <div class="color-dot" data-color="#84c1e8" style="background:#84c1e8"></div>
+            <div class="color-dot" data-color="#c9a7eb" style="background:#c9a7eb"></div>
+            <div class="color-dot" data-color="#f9c74f" style="background:#f9c74f"></div>
+          </div>
+          <button id="add-category-btn">+ Category</button>
+        </div>
+      </div>
+
+      <!-- Categories will render here -->
+      <div id="categories-container"></div>
+
+    </div>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="pract3.js"></script>
+  </body>
+</html>
